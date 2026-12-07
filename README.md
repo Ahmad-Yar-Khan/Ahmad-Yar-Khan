@@ -1,31 +1,34 @@
-# Salam, I'm Muhammad Ahmad Yar Khan! 👋
+# Hi, I'm Ahmad 👋
 
-I am a 3rd-year Computer Science student at **FAST-NUCES Lahore** and an aspiring AI Researcher. I am passionate about building intelligent systems that bridge the gap between low-level hardware efficiency and high-level human-centric applications.
+I build **agentic AI systems**: multi-agent LLM applications that reason over real-world data, use tools, check their own outputs, and run on production-ready backends.
 
----
+I'm most interested in what makes AI **reliable, not just impressive**: orchestrating specialized agents, validating and evaluating responses, and keeping humans in the loop for actions that matter.
 
-### 🚀 What I'm Up To
-- **AI/NLP:** Developing **RAG (Retrieval-Augmented Generation)** pipelines using LangChain, FAISS, and Google Gemini.
-- **Systems:** Exploring low-level architecture through **x86 Assembly** and socket programming.
-- Full-Stack Dev: Architecting scalable web applications using the MERN Stack (MongoDB, Express, React, Node.js) and Flutter, focusing on SOLID principles and clean system design.
----
-
-### 🛠️ Tech Stack
-
-| Category | Technologies |
-| :--- | :--- |
-| **Languages** | Python, C/C++, Dart, x86 Assembly (8086), JavaScript |
-| **Frontend** | React.js, Flutter, Tailwind CSS |
-| **Backend** | Node.js, Express.js, FastAPI |
-| **Database** | MongoDB, Firebase, SQL |
-| **AI/ML** | LangChain, HuggingFace, Scikit-learn, spaCy, FAISS |
-| **Tools** | Git, Docker, Linux, Wireshark, Figma |
+I build end to end, with FastAPI backends and Next.js frontends, so I think in complete products, not isolated model calls.
 
 ---
 
-### 📫 Connect with Me
-- **LinkedIn:** https://www.linkedin.com/in/ahmadyarkhan1/
-- **Email:** ahmad.myarkhan@gmail.com
-- **Location:** Lahore, Pakistan 🇵🇰
+### 🔨 What I'm building
 
----
+| Project | What it does |
+|---|---|
+| [**CarVisor**](https://github.com/Ahmad-Yar-Khan/Carvisor) | Agentic copilot for buying and selling cars in Pakistan: market-informed pricing, listing recommendations, ad generation, scam detection, and approval-gated tool execution. |
+| [**SmartInterview**](https://github.com/Ahmad-Yar-Khan/AI-Interview-Confidence-Analysis) | Voice-driven AI interview platform on LangGraph: resume-aware questions, reflection-based validation, rubric-driven scoring, and adaptive follow-ups. |
+
+### 🧰 Stack
+
+**AI / LLM:** LangGraph · Groq · Pydantic · scikit-learn
+**Backend:** Python · FastAPI · Supabase · PostgreSQL
+**Frontend:** Next.js
+**Tooling:** pytest · Git
+
+### 📍 Background
+
+- **Folio3**: SWE intern on ReplyMind, an AI-assisted unified messaging platform (FastAPI + Supabase)
+- **University of Calgary (MITACS GRI)**: AI-assisted XR research on personalized scaffolding for nonspeaking autistic individuals
+- **FAST-NUCES**: Final-year CS student (graduating June 2027), Dean's List, President of the Character Building Society
+
+### 📫 Reach me
+
+Open to **AI Engineering** and **Agentic AI** roles.
+[LinkedIn](https://www.linkedin.com/in/ahmadyarkhan1/) · [Email](mailto:[ahmad.myarkhan@gmail.com])
